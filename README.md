@@ -6,7 +6,7 @@
      GitHub écrit alors une adresse « https://github.com/user-attachments/assets/... » : la laisser seule sur sa ligne.
      Tant que ce n'est pas fait, l'image ci-dessous ouvre la vidéo. -->
 <!-- DÉBUT VIDÉO -->
-<p align="center"><a href="docs/video-presentation.mp4"><img src="docs/video-apercu.jpg" alt="Voir la vidéo de présentation" width="800"></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=ZEjWHAd2IgQ"><img src="docs/video-apercu.jpg" alt="Voir la vidéo de présentation sur YouTube" width="800"></a></p>
 <!-- FIN VIDÉO -->
 
 <p align="center">
